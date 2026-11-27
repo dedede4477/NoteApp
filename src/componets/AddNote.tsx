@@ -21,7 +21,7 @@ const AddNote = ({notes, setNotes}) => {
         <button 
             className="bg-teal-500 px-2 py-1 rounded cursor-pointer"
             onClick={handleAddNote}
-        >Add New Task</button>
+        >Add New Note</button>
     </div>
     )
 }
